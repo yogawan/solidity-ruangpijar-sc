@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "foundry-solidity": {
+      "commit": "285417bb2a1f63818ef4f566b6a90b99509df306",
+      "computedHash": "dfd6772c923f9b49d53982dedb83f43618e982f952c01931a6d55c559d2f253d",
+      "skillPath": "archive/foundry-solidity/SKILL.md",
+      "source": "tenequm/skills",
+      "sourceType": "github"
+    },
+    "solidity": {
+      "commit": "7682ca77710e0971eab4e0ae5dddfa281aea0ba5",
+      "computedHash": "779d38017c69d96c69dfd83730a0f5af9d97f2ad84ab10d17a94d4dd72ce34ca",
+      "skillPath": "solidity/SKILL.md",
+      "source": "Mindrally/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
